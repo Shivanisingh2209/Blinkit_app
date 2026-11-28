@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'package:blinkit_app/domain/constants/appcolors.dart';
-import 'package:blinkit_app/repository/screens/login/loginscreen.dart';
+import 'package:blinkit_app/repository/screens/auth/loginscreen.dart';
 import 'package:blinkit_app/repository/widgets/uihelper.dart';
 import 'package:flutter/material.dart';
 
